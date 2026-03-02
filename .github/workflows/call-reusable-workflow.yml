@@ -1,0 +1,11 @@
+name: Call Reusable Workflow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  call-reusable:
+    uses: quentinadam/test3/.github/workflows/reusable-workflow.yml@main
